@@ -19,6 +19,3 @@ if st.button("Generate QR Code"):
     else:
         st.warning("Please enter data to generate the QR code")
 
-# Footer
-st.write("All copy rights reserved © 2023 Hamza Ali")
-
